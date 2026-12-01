@@ -1,39 +1,5 @@
 [
   {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
-    "title": "Consultant Fonduri Europene Junior",
-    "company": "NEOTRUST LAND S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
-    "status": "scraped",
-    "tags": [
-      "implementare proiecte",
-      "fonduri europene"
-    ],
-    "matchPercentage": 92,
-    "reason": "Poziția Junior pe fonduri europene corespunde exact competențelor de elaborare proiect și depunere cerere de finanțare, la nivel entry-level."
-  },
-  {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
-    "title": "Consultant Fonduri Europene",
-    "company": "NEOTRUST LAND S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
-    "status": "scraped",
-    "tags": [
-      "implementare proiecte",
-      "fonduri europene"
-    ],
-    "matchPercentage": 85,
-    "reason": "Rolul de consultant fonduri europene folosește direct implementarea proiectelor și gestionarea dosarului de finanțare, fără cerință de experiență îndelungată."
-  },
-  {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
     "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
     "company": "LAJEDO SRL",
@@ -45,10 +11,11 @@
     "date": "2026-11-29T20:57:48.576Z",
     "status": "scraped",
     "tags": [
+      "protectia mediului",
       "monitorizare indicatori"
     ],
-    "matchPercentage": 80,
-    "reason": "Titlul de tehnician în protecția mediului se potrivește direct cu domeniul tău, iar nivelul sub 3 ani este potrivit pentru entry-level."
+    "matchPercentage": 85,
+    "reason": "Tehnician în protecția mediului/ecolog, direct în domeniu, cu experiență sub 3 ani și nivel entry."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
@@ -61,10 +28,27 @@
     "date": "2026-11-29T20:57:48.551Z",
     "status": "scraped",
     "tags": [
-      "protecția mediului",
-      "management deșeuri"
+      "management deșeuri",
+      "protecția mediului"
     ],
-    "matchPercentage": 80,
-    "reason": "Managementul deșeurilor este direct în sfera protecției mediului, iar cerința de sub 3 ani experiență este potrivită pentru un absolvent."
+    "matchPercentage": 85,
+    "reason": "Specialist managementul deșeurilor este direct în domeniul protecției mediului, cu experiență sub 3 ani."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.547Z",
+    "status": "scraped",
+    "tags": [
+      "fonduri europene",
+      "implementare proiecte"
+    ],
+    "matchPercentage": 78,
+    "reason": "Consultant fonduri europene junior, nivel potrivit și domeniu apropiat de implementarea proiectelor europene."
   }
 ]
