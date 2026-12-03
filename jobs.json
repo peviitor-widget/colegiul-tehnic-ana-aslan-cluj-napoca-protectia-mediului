@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
-    "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
-    "company": "LAJEDO SRL",
-    "location": [
-      "Ploiești",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.576Z",
-    "status": "scraped",
-    "tags": [
-      "protectia mediului",
-      "monitorizare indicatori"
-    ],
-    "matchPercentage": 85,
-    "reason": "Tehnician în protecția mediului/ecolog, direct în domeniu, cu experiență sub 3 ani și nivel entry."
-  },
-  {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
     "title": "SPECIALIST ÎN MANAGEMENTUL DESEURILOR",
     "company": "VIVANI SALUBRITATE SA",
@@ -28,11 +10,11 @@
     "date": "2026-11-29T20:57:48.551Z",
     "status": "scraped",
     "tags": [
-      "management deșeuri",
-      "protecția mediului"
+      "protecția mediului",
+      "sănătate publică"
     ],
-    "matchPercentage": 85,
-    "reason": "Specialist managementul deșeurilor este direct în domeniul protecției mediului, cu experiență sub 3 ani."
+    "matchPercentage": 88,
+    "reason": "Specialist în managementul deșeurilor este direct în domeniul protecției mediului și cere mai puțin de 3 ani experiență."
   },
   {
     "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
@@ -48,7 +30,25 @@
       "fonduri europene",
       "implementare proiecte"
     ],
-    "matchPercentage": 78,
-    "reason": "Consultant fonduri europene junior, nivel potrivit și domeniu apropiat de implementarea proiectelor europene."
+    "matchPercentage": 85,
+    "reason": "Consultant fonduri europene junior folosește direct competențele de elaborare și implementare a proiectelor europene, la nivel potrivit."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
+    "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
+    "company": "LAJEDO SRL",
+    "location": [
+      "Ploiești",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.576Z",
+    "status": "scraped",
+    "tags": [
+      "gestionarea riscului",
+      "monitorizarea indicatorilor"
+    ],
+    "matchPercentage": 82,
+    "reason": "Postul de tehnician în protecția mediului se potriveste direct domeniului și nivelului de experiență cerut."
   }
 ]
