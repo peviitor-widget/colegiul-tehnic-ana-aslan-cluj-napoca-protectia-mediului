@@ -1,22 +1,5 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
-    "title": "SPECIALIST ÎN MANAGEMENTUL DESEURILOR",
-    "company": "VIVANI SALUBRITATE SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.551Z",
-    "status": "scraped",
-    "tags": [
-      "protecția mediului",
-      "sănătate publică"
-    ],
-    "matchPercentage": 88,
-    "reason": "Specialist în managementul deșeurilor este direct în domeniul protecției mediului și cere mai puțin de 3 ani experiență."
-  },
-  {
     "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
     "title": "Consultant Fonduri Europene Junior",
     "company": "NEOTRUST LAND S.R.L.",
@@ -24,31 +7,30 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
+    "date": "2026-12-03T17:59:32.063Z",
     "status": "scraped",
     "tags": [
-      "fonduri europene",
-      "implementare proiecte"
+      "implementare proiecte",
+      "fonduri europene"
     ],
-    "matchPercentage": 85,
-    "reason": "Consultant fonduri europene junior folosește direct competențele de elaborare și implementare a proiectelor europene, la nivel potrivit."
+    "matchPercentage": 82,
+    "reason": "Consultant fonduri europene junior, nivel potrivit și sarcini direct pe implementarea proiectelor europene."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
-    "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
-    "company": "LAJEDO SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
+    "title": "SPECIALIST IN ACHIZITII",
+    "company": "DIVINGARDEN SRL",
     "location": [
-      "Ploiești",
+      "Beiuș",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.576Z",
+    "date": "2026-12-03T17:59:31.880Z",
     "status": "scraped",
     "tags": [
-      "gestionarea riscului",
-      "monitorizarea indicatorilor"
+      "achiziții echipamente"
     ],
-    "matchPercentage": 82,
-    "reason": "Postul de tehnician în protecția mediului se potriveste direct domeniului și nivelului de experiență cerut."
+    "matchPercentage": 65,
+    "reason": "Poziția de specialist în achiziții cu sub 3 ani experiență folosește parțial competența de achiziție a echipamentelor, fiind în domeniul procurement."
   }
 ]
