@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
+    "title": "Working Student for Health Safety and Environment",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:15:46.695Z",
+    "status": "scraped",
+    "tags": [
+      "protecția mediului",
+      "sănătate publică"
+    ],
+    "matchPercentage": 68,
+    "reason": "Working student HSE entry-level care atinge protecția mediului și sănătatea/securitatea, potrivire parțială de domeniu."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:15:46.695Z",
+    "status": "scraped",
+    "tags": [
+      "managementul bugetului",
+      "planificare"
+    ],
+    "matchPercentage": 60,
+    "reason": "Administrare tehnică de proiect entry-level cu buget, planificare și livrabile, parțial relevantă pentru proiectele implementate."
+  }
+]
